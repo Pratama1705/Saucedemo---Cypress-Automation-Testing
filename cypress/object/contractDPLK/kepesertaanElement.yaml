@@ -1,0 +1,108 @@
+objectModels:
+  workflowStatusText:
+    id: "xpath==//div[text()='Status Workflow']"
+    en: "xpath==//div[text()='']"
+  
+  verifiedParticipantDetailIcon:
+    id: "xpath==(//span[text()='Verified']/../following-sibling::td[2])[1]"
+    en: "xpath==(//span[text()='']/../following-sibling::td[2])[1]"
+  
+  identityTypeDropdown:
+    id: "xpath==//h3[text()='Tipe Identitas']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  mobileNumberField:
+    id: "xpath==//h3[text()='Nomor Handphone']/following-sibling::div[1]/div/input"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input"
+  
+  identityNumberField:
+    id: "xpath==//h3[text()='Nomor Identitas']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+
+  homePhoneNumberField:
+    id: "xpath==//h3[text()='Nomor Telepon Rumah']/following-sibling::div[1]/div/input"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input"
+  
+  fullNameField:
+    id: "xpath==//h3[text()='Nama Lengkap']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+
+  emailField:
+    id: "xpath==//h3[text()='Email']/following-sibling::div[1]/div/input"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input"
+
+  firstNameField:
+    id: "xpath==//h3[text()='Nama Depan']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+
+  indonesiaCitizenRadioButton:
+    id: "xpath==(//h3[text()='Kewarganegaraan']/following-sibling::div[1]/div/input)[1]"
+    en: "xpath==(//h3[text()='']/following-sibling::div[1]/div/input)[1]"
+
+  foreignCitizenRadioButton:
+    id: "xpath==(//h3[text()='Kewarganegaraan']/following-sibling::div[1]/div/input)[2]"
+    en: "xpath==(//h3[text()='']/following-sibling::div[1]/div/input)[2]"
+  
+  lastNameField:
+    id: "xpath==//h3[text()='Nama Belakang']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+
+  npwpField:
+    id: "xpath==//h3[text()='NPWP']/following-sibling::div[1]/div/input"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input"
+  
+  genderDropdown:
+    id: "xpath==//h3[text()='Jenis Kelamin']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  requiredTaxDropdown:
+    id: "xpath==//h3[text()='Wajib Lapor Pajak?']/following-sibling::div[1]/input"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/input"
+
+  birthPlaceField:
+    id: "xpath==//h3[text()='Tempat Lahir']/following-sibling::div[1]/div/input"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input"
+  
+  motherMaidenNameField:
+    id: "xpath==//h3[text()='Nama Ibu Kandung']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  birthDateField:
+    id: "xpath==//h3[text()='Tanggal Lahir']/following-sibling::div[1]/div"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div"
+  
+  occupationField:
+    id: "xpath==//h3[text()='Pekerjaan']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  maritalStatusDropdown:
+    id: "xpath==//h3[text()='Status Perkawinan']/following-sibling::div[1]/div/select"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select"
+  
+  sourceFundDropdown:
+    id: "xpath==//h3[text()='Sumber Dana']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  addressTextArea:
+    id: "xpath==//h3[text()='Alamat']/following-sibling::div[1]/div/textarea"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/textarea"
+  
+  averageAnnualIncomeDropdown:
+    id: "xpath==//h3[text()='Pendapatan Tahunan Rata-Rata']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  purposeDropdown:
+    id: "xpath==//h3[text()='Tujuan']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  provinceDropdown:
+    id: "xpath==//h3[text()='Provinsi']/following-sibling::div[1]/div/select"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select"
+  
+  cityDropdown:
+    id: "xpath==//h3[text()='Kota']/following-sibling::div[1]/div/select"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select"
+  
+  postalCodeField:
+    id: "xpath==//h3[text()='Kode Pos']/following-sibling::div[1]/div/input"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input"

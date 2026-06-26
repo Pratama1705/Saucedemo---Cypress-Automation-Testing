@@ -21,3 +21,30 @@ require('cypress-xpath');
 Cypress.on('uncaught:exception', (err, runnable) => {
   return false;
 });
+
+afterEach(function () {
+  cy.task('generateWordReport', {
+    testState: this.currentTest.state,
+    testCaseName: Cypress.currentTest.title,
+    screenshots: Cypress.env('screenshotsList') || [],
+  });
+
+  const htmlCollectData = Cypress.env('htmlGenerator') || [];
+  htmlCollectData.push({
+    status: this.currentTest.state,
+    name: Cypress.currentTest.title,
+    image: Cypress.env('screenshotsList') || [],
+  });
+  Cypress.env('htmlGenerator', htmlCollectData);
+
+  Cypress.env('screenshotsList', []);
+});
+
+after(function () {
+  cy.log(Cypress.env('htmlGenerator'))
+  cy.task('collectors', {
+    htmlDataObject: Cypress.env('htmlGenerator') || [],
+  });
+
+  Cypress.env('htmlGenerator', []);
+});

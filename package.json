@@ -6,14 +6,21 @@
   "author": "",
   "type": "commonjs",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "dependencies": {
     "cypress": "^15.0.0",
+    "docx": "^9.7.1",
     "js-yaml": "^4.1.0"
   },
   "devDependencies": {
-    "cypress-xpath": "^2.0.1"
+    "cypress-multi-reporters": "^2.0.5",
+    "cypress-xpath": "^2.0.1",
+    "mochawesome-merge": "^5.1.1"
+  },
+  "scripts": {
+    "cy:run:chrome": "cypress run --browser chrome --headless --reporter mochawesome",
+    "cy:run:edge": "cypress run --browser edge --headless --reporter mochawesome",
+    "report:merge": "mochawesome-merge mochawesome-report/*.json > mochawesome-report/report.json",
+    "report:generate": "marge mochawesome-report/mochawesome.json -f report -o mochawesome-report --inline",
+    "report:clean": "rmdir /s /q mochawesome-report && rmdir /s /q cypress\\screenshots && rmdir /s /q cypress\\videos"
   }
 }

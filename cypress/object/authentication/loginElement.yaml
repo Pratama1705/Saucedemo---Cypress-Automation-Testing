@@ -1,0 +1,52 @@
+objectModels:
+  loginPageWelcomeText:
+    id: "xpath==//span[text()='Selamat datang di Portal Korporasi PT Asuransi Jiwa IFG']"
+    en: "xpath==//span[text()='']"
+
+  emailField:
+    id: "cssSelector==input[id='email']"
+    en: "cssSelector==input[id='email']"
+
+  passwordField:
+    id: "cssSelector==input[id='password']"
+    en: "cssSelector==input[id='password']"
+
+  loginButton:
+    id: "cssSelector==button[id='login']"
+    en: "cssSelector==button[id='login']"
+
+  verificationModalPageText:
+    id: "xpath==//div[text()='Kode Verifikasi']"
+    en: "xpath==//div[text()='']"
+  
+  inputOTPField_1:
+    id: "xpath==//div[@class='code-inputs']/input[1]"
+    en: "xpath==//div[@class='code-inputs']/input[1]"
+  
+  inputOTPField_2:
+    id: "xpath==//div[@class='code-inputs']/input[2]"
+    en: "xpath==//div[@class='code-inputs']/input[2]"
+  
+  inputOTPField_3:
+    id: "xpath==//div[@class='code-inputs']/input[3]"
+    en: "xpath==//div[@class='code-inputs']/input[3]"
+  
+  inputOTPField_4:
+    id: "xpath==//div[@class='code-inputs']/input[4]"
+    en: "xpath==//div[@class='code-inputs']/input[4]"
+  
+  inputOTPField_5:
+    id: "xpath==//div[@class='code-inputs']/input[5]"
+    en: "xpath==//div[@class='code-inputs']/input[5]"
+  
+  inputOTPField_6:
+    id: "xpath==//div[@class='code-inputs']/input[6]"
+    en: "xpath==//div[@class='code-inputs']/input[6]"
+
+  verificationOTPButton:
+    id: "cssSelector==button[id='verificationOtp']"
+    en: "cssSelector==button[id='verificationOtp']"
+  
+  homePage:
+    id: "cssSelector==button[id='dropdown-notif']"
+    en: "cssSelector==button[id='dropdown-notif']"

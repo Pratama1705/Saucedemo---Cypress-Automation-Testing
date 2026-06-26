@@ -1,0 +1,385 @@
+objectModels:
+  contractDPLKMenu:
+    id: "xpath==//div[text()='Kontrak DPLK']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  ringkasanSubMenu:
+    id: "xpath==//div[text()='Ringkasan' and @role='button']"
+    en: "xpath==//div[text()='' and @role='button']"
+  
+  kepesertaanSubMenu:
+    id: "xpath==//div[text()='Kepesertaa' and @role='button']"
+    en: "xpath==//div[text()='' and @role='button']"
+  
+  administrasiSubMenu:
+    id: "xpath==//div[text()='Administrasi' and @role='button']"
+    en: "xpath==//div[text()='' and @role='button']"
+
+  dataContractText:
+    id: "xpath==//div[text()='Data Kontrak']"
+    en: "xpath==//div[text()='']/.."
+
+  tableList:
+    id: "cssSelector==table"
+    en: "cssSelector==table"
+
+  contractNumberText:
+    id: "xpath==//div[text()='Nomor Kontrak']"
+    en: "xpath==//div[text()='']/.."
+  
+  companyNameText:
+    id: "xpath==//div[text()='Nama Perusahaan']"
+    en: "xpath==//div[text()='']/.."
+  
+  policyTypeText:
+    id: "xpath==//div[text()='Jenis Polis']"
+    en: "xpath==//div[text()='']/.."
+  
+  productNameText:
+    id: "xpath==//div[text()='Nama Produk']"
+    en: "xpath==//div[text()='']/.."
+ 
+  allocationTypeText:
+    id: "xpath==//div[text()='Jenis Alokasi Tabungan']"
+    en: "xpath==//div[text()='']/.."
+  
+  statusText:
+    id: "xpath==//div[text()='Status']"
+    en: "xpath==//div[text()='']/.."
+  
+  tableContainer:
+    id: "xpath==//table[@role='table']/.."
+    en: "xpath==//table[@role='table']/.."
+  
+  selectedContract:
+    id: "xpath==(//span[text()='Lihat']/..)[2]"
+    en: "xpath==(//span[text()='']/..)[2]"
+  
+  basicInformationText:
+    id: "xpath==//div[text()='Informasi Umum']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  contributionText:
+    id: "xpath==//div[text()='Kontribusi']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  fundText:
+    id: "xpath==//div[text()='Pendanaan']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  feeText:
+    id: "xpath==//div[text()='Biaya']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  accountBalanceText:
+    id: "xpath==//div[text()='Saldo Akun']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  listParticipantText:
+    id: "xpath==//div[text()='Data Peserta']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  listExportText:
+    id: "xpath==//div[text()='Daftar Ekspor']/.."
+    en: "xpath==//div[text()='']/.."
+  
+  informationNonMandatoryText:
+    id: "xpath==//p[text()='PIC Perusahaan hanya dapat melakukan perubahan data non-mandatory. Apabila ada data yang ingin diubah, harap menghubungi PIC DPLK.']"
+    en: "xpath==//p[text()='']"
+  
+  policyNumberField:
+    id: "xpath==//input[@id='policyNumber' and @disabled]"
+    en: "xpath==//input[@id='policyNumber' and @disabled]"
+  
+  retirementAgeField:
+    id: "xpath==//input[@id='ageRetired' and @disabled]"
+    en: "xpath==//input[@id='ageRetired' and @disabled]"
+  
+  effectiveDateField:
+    id: "xpath==//h3[contains(text(), 'Tanggal Berlaku')]"
+    en: "xpath==//h3[contains(text(), '')]"
+  
+  policyTypeField:
+    id: "xpath==//h3[contains(text(), 'Jenis Polis')]"
+    en: "xpath==//h3[contains(text(), '')]"
+
+  earlyRetirementAgeField:
+    id: "xpath==//input[@id='ageEarlyRetirement' and @disabled]"
+    en: "xpath==//input[@id='ageEarlyRetirement' and @disabled]"
+  
+  agreementNumberField:
+    id: "xpath==//input[@id='agreementNumber']"
+    en: "xpath==//input[@id='agreementNumber']"
+  
+  backButton:
+    id: "xpath==//span[text()='Kembali']/.."
+    en: "xpath==//span[text()='']/.."
+  
+  changesHistoryButton:
+    id: "xpath==//span[text()='Riwayat Perubahan']/.."
+    en: "xpath==//span[text()='']/.."
+  
+  renewButton:
+    id: "xpath==//span[text()='Perbarui']/parent::*[@disabled]"
+    en: "xpath==//span[text()='']/parent::*[@disabled]"
+  
+  paymentFrequencyDropdown:
+    id: "xpath==//h3[text()='Frekuensi Pembayaran Iuran']/following-sibling::div[1]/div/select"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select"
+  
+  bankContributionAddressField:
+    id: "xpath==//h3[text()='Alamat Bank Kontribusi']/following-sibling::div[1]/div/textarea"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/textarea"
+  
+  bankContributionAccountNumberField:
+    id: "xpath==//h3[text()='Nomor Rekening Bank Kontribusi']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  currencyDropdown:
+    id: "xpath==//h3[text()='Mata Uang']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  contributionBankCodeDropdown:
+    id: "xpath==//h3[text()='Kode Bank Kontribusi']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  swiftCodeField:
+    id: "xpath==//h3[text()='Kode Swift']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  contributionBankAccountNameField:
+    id: "xpath==//h3[text()='Nama Rekening Bank Kontribusi']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  contributionDetailText:
+    id: "xpath==//p[text()='Detail Kontribusi']"
+    en: "xpath==//p[text()='']"
+  
+  employeeLevelText:
+    id: "xpath==//div[text()='Tingkat Jabatan']"
+    en: "xpath==//div[text()='']"
+  
+  workYearText:
+    id: "xpath==//div[text()='Tahun Bekerja']"
+    en: "xpath==//div[text()='']"
+  
+  fromWorkYearText:
+    id: "xpath==//div[text()='Dari']"
+    en: "xpath==//div[text()='']"
+  
+  toWorkYearText:
+    id: "xpath==//div[text()='Sampai']"
+    en: "xpath==//div[text()='']"
+  
+  employerContributionText:
+    id: "xpath==//div[text()='Kontribusi Pemberi Kerja']"
+    en: "xpath==//div[text()='']"
+  
+  percentageText:
+    id: "xpath==//div[text()='Persentase']"
+    en: "xpath==//div[text()='']"
+  
+  nominalText:
+    id: "xpath==//div[text()='Nominal']"
+    en: "xpath==//div[text()='']"
+  
+  employeeContributionText:
+    id: "xpath==//div[text()='Kontribusi Pekerja']"
+    en: "xpath==//div[text()='']"
+  
+  employerAllocationPercentageText:
+    id: "xpath==//div[text()='Persentase Alokasi Pemberi Kerja']"
+    en: "xpath==//div[text()='']"
+  
+  employeeAllocationPercentageText:
+    id: "xpath==//div[text()='Persentase Alokasi Pekerja']"
+    en: "xpath==//div[text()='']"
+  
+  fundCodeText:
+    id: "xpath==//div[text()='Kode Pendanaan']"
+    en: "xpath==//div[text()='']"
+  
+  participantChangeableText:
+    id: "xpath==//div[text()='Dapat Diubah oleh Peserta']"
+    en: "xpath==//div[text()='']"
+  
+  defaultText:
+    id: "xpath==//div[text()='Default']"
+    en: "xpath==//div[text()='']"
+  
+  assetPriceText:
+    id: "xpath==//div[text()='Biaya Aset']"
+    en: "xpath==//div[text()='']"
+  
+  usePriceAssetCheckbox:
+    id: "xpath==//label[text()='Gunakan Biaya Aset']/preceding-sibling::input[@disabled]"
+    en: "xpath==//label[text()='']/preceding-sibling::input[@disabled]"
+  
+  initialFundTransferText:
+    id: "xpath==//div[text()='Transfer Dana Awal']"
+    en: "xpath==//div[text()='']"
+
+  fundTransferSchemaDropdown:
+    id: "xpath==//h3[text()='Skema Biaya Transfer Dana']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  fundTransferNominalField:
+    id: "xpath==//h3[text()='Biaya Transfer Dana (Nominal)']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  fundTransferPercentageField:
+    id: "xpath==//h3[text()='Biaya Transfer Dana (%)']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  registerFundText:
+    id: "xpath==//div[text()='Biaya Pendaftaran']"
+    en: "xpath==//div[text()='']"
+
+  feeRegisterSchemaField:
+    id: "xpath==//h3[text()='Skema Biaya Pendaftaran']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+  
+  feeRegisterField:
+    id: "xpath==//h3[text()='Biaya Registrasi (Nominal)']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  feeRegisterPercentageField:
+    id: "xpath==//h3[text()='Biaya Pendaftaran (%)']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  adminFeeText:
+    id: "xpath==//div[text()='Biaya Admin']"
+    en: "xpath==//div[text()='']"
+
+  basedOnAssetCheckbox:
+    id: "xpath==//label[text()='Berdasarkan aset']/preceding-sibling::input[@disabled]"
+    en: "xpath==//label[text()='']/preceding-sibling::input[@disabled]"
+  
+  fixCheckbox:
+    id: "xpath==//label[text()='Jumlah Tetap']/preceding-sibling::input[@disabled]"
+    en: "xpath==//label[text()='']/preceding-sibling::input[@disabled]"
+  
+  assetManagementFeeField:
+    id: "xpath==//h3[text()='Biaya Pengelolaan Aset (Bulanan)']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  handoverFeeField:
+    id: "xpath==//h3[text()='Biaya Pengalihan Dana']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  adminFeeSchemaDropdown:
+    id: "xpath==//h3[text()='Skema Biaya Admin']/following-sibling::div[1]/div/select[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/select[@disabled]"
+
+  adminFeeBasedOnContributionCheckbox:
+    id: "xpath==//label[text()='Biaya Admin Berdasarkan Kontribusi']/preceding-sibling::input[@disabled]"
+    en: "xpath==//label[text()='']/preceding-sibling::input[@disabled]"
+  
+  adminFeeInputtedOnContributionCheckbox:
+    id: "xpath==//label[text()='Masukkan Biaya Admin pada Kontribusi']/preceding-sibling::input[@disabled]"
+    en: "xpath==//label[text()='']/preceding-sibling::input[@disabled]"
+  
+  switchingFeeField:
+    id: "xpath==//h3[text()='Biaya Switching']/following-sibling::div[1]/div/input[@disabled]"
+    en: "xpath==//h3[text()='']/following-sibling::div[1]/div/input[@disabled]"
+  
+  exportButton:
+    id: "xpath==//span[text()='Ekspor']/.."
+    en: "xpath==//span[text()='']/.."
+  
+  effectiveDateText:
+    id: "xpath==//div[text()='Tanggal Efektif']"
+    en: "xpath==//div[text()='']"
+  
+  companySectorText:
+    id: "xpath==//div[text()='Bidang Usaha']"
+    en: "xpath==//div[text()='']"
+  
+  businessSectorText:
+    id: "xpath==//div[text()='Sektor Bisnis']"
+    en: "xpath==//div[text()='']"
+  
+  totalParticipantText:
+    id: "xpath==//div[text()='Total Peserta']"
+    en: "xpath==//div[text()='']"
+  
+  investmentCodeText:
+    id: "xpath==//div[text()='Kode Investasi']"
+    en: "xpath==//div[text()='']"
+  
+  topUpText:
+    id: "xpath==//div[text()='Transfer Lainnya']"
+    en: "xpath==//div[text()='']"
+  
+  otherTransferText:
+    id: "xpath==//div[text()='Top Up']"
+    en: "xpath==//div[text()='']"
+  
+  employerText:
+    id: "xpath==//div[text()='Pemberi Kerja']"
+    en: "xpath==//div[text()='']"
+  
+  employeeText:
+    id: "xpath==//div[text()='Pekerja']"
+    en: "xpath==//div[text()='']"
+  
+  dppk92Text:
+    id: "xpath==//div[text()='DPPK - 92']"
+    en: "xpath==//div[text()='']"
+  
+  dppkText:
+    id: "xpath==//div[text()='DPPK']"
+    en: "xpath==//div[text()='']"
+  
+  investmentResultText:
+    id: "xpath==//div[text()='Hasil Investasi']"
+    en: "xpath==//div[text()='']"
+  
+  finalBalanceText:
+    id: "xpath==//div[text()='Saldo Akhir']"
+    en: "xpath==//div[text()='']"
+  
+  numberText:
+    id: "xpath==//div[text()='No']"
+    en: "xpath==//div[text()='']"
+  
+  policyNumberText:
+    id: "xpath==//div[text()='Nomor Polis']"
+    en: "xpath==//div[text()='']"
+  
+  participantNumberText:
+    id: "xpath==//div[text()='Nomor Peserta']"
+    en: "xpath==//div[text()='']"
+  
+  participantNameText:
+    id: "xpath==//div[text()='Nama Peserta']"
+    en: "xpath==//div[text()='']"
+  
+  participantBirthDateText:
+    id: "xpath==//div[text()='Tanggal Lahir Peserta']"
+    en: "xpath==//div[text()='']"
+  
+  validDateText:
+    id: "xpath==//div[text()='Tanggal Berlaku']"
+    en: "xpath==//div[text()='']"
+  
+  participantStatusText:
+    id: "xpath==//div[text()='Status Kepesertaan']"
+    en: "xpath==//div[text()='']"
+  
+  freezeText:
+    id: "xpath==//div[text()='Dibekukan']"
+    en: "xpath==//div[text()='']"
+  
+  actionText:
+    id: "xpath==//div[text()='Aksi']"
+    en: "xpath==//div[text()='']"
+  
+  fileNameText:
+    id: "xpath==//div[text()='Nama File']"
+    en: "xpath==//div[text()='']"
+  
+  dateTimeRequestExportText:
+    id: "xpath==//div[text()='Tanggal & Waktu Pengajuan']"
+    en: "xpath==//div[text()='']"
+
